@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+dist/
+.vite/
+
+# Nextflow / Snakemake / Bioinformatics
+work/
+.nextflow*
+.snakemake/
+pipeline/data/raw/
+pipeline/data/staging/
+*.vcf.gz
+*.vcf.gz.tbi
+*.bcf
+*.bcf.csi
+*.bed
+*.bim
+*.fam
+
+# Env & OS
+.env
+.DS_Store
+Thumbs.db
